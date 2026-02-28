@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PayPal">
+  <defs>
+    <linearGradient id="pp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f5fff" />
+      <stop offset="1" stop-color="#00a2ff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#pp-bg)" />
+  <path
+    d="M24 14h14.4c7 0 11.6 4.6 11.6 11.1 0 7.4-5.5 12.3-13.5 12.3h-6.2L28 50H18l6-36zm8.1 8.3-1.5 8.9h5.8c3.2 0 5.3-2 5.3-4.8 0-2.6-1.9-4.1-5.1-4.1h-4.5z"
+    fill="#ffffff"
+  />
+</svg>

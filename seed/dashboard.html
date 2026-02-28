@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanjama Dashboard | AI-Powered Trading Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <canvas id="dashboard-matrix" aria-hidden="true"></canvas>
+    <div id="matrix-vignette" aria-hidden="true"></div>
+
+    <div class="dashboard-shell">
+      <header id="dashboard-navbar"></header>
+
+      <main class="dashboard-main">
+        <section class="dashboard-left">
+          <section id="market-selector" class="panel"></section>
+          <section id="chart-panel" class="panel"></section>
+          <section id="portfolio-panel" class="panel"></section>
+        </section>
+        <aside id="alerts-panel" class="panel alerts-panel"></aside>
+      </main>
+
+      <footer id="dashboard-footer" class="dashboard-footer"></footer>
+    </div>
+
+    <div id="strategies-modal" class="modal hidden" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-head">
+          <h2>Strategies</h2>
+          <button type="button" id="close-strategies-modal" class="modal-close" aria-label="Close modal">
+            x
+          </button>
+        </div>
+        <div id="strategies-modal-content" class="modal-content"></div>
+      </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

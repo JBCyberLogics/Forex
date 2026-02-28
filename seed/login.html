@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanjama Login | AI-Powered Trading Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="auth-page" data-auth-page="login">
+    <canvas id="matrix-layer" aria-hidden="true"></canvas>
+    <header class="top-navbar">
+      <div class="nav-shell">
+        <a class="nav-logo" href="index.html" aria-label="Wanjama home">
+          <img src="logo.png" alt="Wanjama logo" />
+          <span>Wanjama</span>
+        </a>
+        <nav class="nav-actions" aria-label="Primary">
+          <a class="nav-link is-active" id="login-nav-btn" href="login.html">Login</a>
+          <a class="nav-link nav-link-primary" id="signup-nav-btn" href="signup.html">Sign Up</a>
+          <a class="nav-link" id="price-nav-btn" href="pricing.html">Price</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="auth-main">
+      <section class="auth-card">
+        <h1 id="auth-title"></h1>
+        <p class="auth-subtitle" id="auth-subtitle"></p>
+        <form id="auth-form" novalidate></form>
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+      </section>
+      <p class="auth-typing"><span id="typing-text"></span></p>
+    </main>
+
+    <script src="auth.js"></script>
+  </body>
+</html>
